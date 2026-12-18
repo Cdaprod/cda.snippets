@@ -1,3 +1,10 @@
+<!-- cdaprod:branding:start -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo.svg#gh-light-mode-only" alt="Cdaprod/" width="80%">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo-dark.svg#gh-dark-mode-only" alt="Cdaprod/" width="80%">
+</p>
+<!-- cdaprod:branding:end -->
+
 [![Jekyll site CI](https://github.com/Cdaprod/cda.snippets/actions/workflows/jekyll-docker.yml/badge.svg)](https://github.com/Cdaprod/cda.snippets/actions/workflows/jekyll-docker.yml) 
 [![Deploy static content to Pages](https://github.com/Cdaprod/cda.snippets/actions/workflows/static.yml/badge.svg)](https://github.com/Cdaprod/cda.snippets/actions/workflows/static.yml)
 
